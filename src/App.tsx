@@ -22,8 +22,13 @@ const App: React.FC = () => {
     const point = stage?.getPointerPosition();
     if (point) {
       let lastLine = lines[lines.length - 1];
-      lastLine = lastLine.concat({ x: point.x, y: point.y });
-      const newLines = lines.slice(0, lines.length - 1).concat([lastLine]);
+      lastLine = lastLine.points.concat([point.x, point.y]);
+      const newLines = lines.slice(0, lines.length - 1).concat([
+        {
+          ...lastLine,
+          points: lastLine,
+        },
+      ]);
       setLines(newLines);
     }
   };
