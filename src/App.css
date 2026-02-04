@@ -1,0 +1,31 @@
+/* src/App.css */
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f0f2f5;
+}
+
+toolbar {
+  padding: 10px;
+  background-color: #ffffff;
+  box-shadow: o 2px 8px rgba(θ, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.canvas-container {
+  flex-grow: 1; /*占据所有剩余空间*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* 画布本身将在 Day 2由react-konva 创建*/
